@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+face_recognition
+sqlmodel
+python-multipart
+pydantic

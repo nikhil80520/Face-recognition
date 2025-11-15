@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  face-recog:
+    build: ./services/face_recog
+    ports:
+      - "8001:8001"
+  rag:
+    build: ./services/rag
+    ports:
+      - "8002:8002"
+  server:
+    build: ./server
+    ports:
+      - "3001:3001"
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
